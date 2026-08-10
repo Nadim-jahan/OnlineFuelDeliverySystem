@@ -1,0 +1,25 @@
+1.0 User Home Page - All Features Availability
+1.1 Admin Login [ref Individual Vehicle Owner 1.2]
+1.2 Admin Control Panel Dashboard
+1.2.1 Side Menu
+1.2.1.1 Verify Driver & Business Registrations Button
+1.2.1.1.1 Show uploaded Documents
+1.2.1.1.2 Approve button
+12
+1.2.1.1.3 Reject button
+1.2.1.2 User Account Management Button
+1.2.1.2.1 Show all users table (Customers, Businesses, Drivers)
+1.2.1.2.2 Suspend/Activate user account button
+1.2.1.3 Update Fuel Prices Button
+1.2.1.3.1 Taking new fuel rates
+1.2.1.3.2 Submit instant app-wide rate update
+1.2.1.4 Live Deliveries Dashboard Button
+1.2.1.4.1 Show live tracking map of active drivers and orders
+1.2.1.5 Service Area Boundaries Button
+1.2.1.5.1 Define and update operational area
+1.2.1.6 Revenue & Sales Stats Button
+1.2.1.6.1 Show daily, weekly, and monthly revenue charts
+1.2.1.7 Customer Support Inbox Button
+1.2.1.7.1 Show open support mail
+1.2.1.7.2 Send direct reply to user
+1.2.1.8 Logout Button [ref Individual Vehicle Owner 1.3.1.7]

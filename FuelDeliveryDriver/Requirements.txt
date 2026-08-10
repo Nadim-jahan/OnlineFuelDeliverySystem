@@ -1,0 +1,18 @@
+1.0 User Home Page - All Features Availability
+1.1 Login [ref Individual Vehicle Owner 1.2]
+1.2 Dashboard
+1.2.1 Side Menu
+1.2.1.1 View and Edit Profile Button [ref Individual Vehicle Owner 1.3.1.2]
+1.2.1.2 Availability Toggle Switch
+1.2.1.2.1 Switch Online/Offline status
+1.2.1.3 Active Duty Zone Button
+1.2.1.3.1 Select operational zone
+1.2.1.4 Nearby Delivery Requests Button
+1.2.1.4.1 Show popup alert with order details & distance
+1.2.1.4.2 Accept Trip Button
+1.2.1.4.2.1 View Customer & Order Info
+1.2.1.4.2.2 Navigate Button [opens Google Maps route]
+1.2.1.4.2.3 Confirm Cash Payment Button
+1.2.1.5 Earnings Summary Button
+1.2.1.5.1 Show daily completed trips and commission earned
+1.2.1.6 Logout Button [ref Individual Vehicle Owner 1.3.1.7]

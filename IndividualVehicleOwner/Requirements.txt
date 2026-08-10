@@ -1,0 +1,53 @@
+1.1 Registration
+1.1.1 Taking full name
+1.1.2 Taking email address
+1.1.3 Taking phone number
+1.1.4 Taking password
+1.1.5 Taking confirm password
+1.1.6 Submitting the form
+1.1.7 Resetting the form
+1.2 Login
+1.2.1 Taking email or phone number
+1.2.2 Taking password
+9
+1.2.3 Providing forgot password option
+1.2.3.1 Submitting email address and getting reset code
+1.2.4 Submission of the login
+1.3 Dashboard
+1.3.1 Side Menu
+1.3.1.1 Dashboard button [ref 1.3]
+1.3.1.2 View Profile Button
+1.3.1.2.1 Show full name
+1.3.1.2.2 Show email
+1.3.1.2.3 Show phone number
+1.3.1.2.4 Show saved vehicle details
+1.3.1.2.5 Edit Profile Button
+1.3.1.2.5.1 Show existing info and taking updated info
+1.3.1.2.5.2 Submission of updated info
+1.3.1.3 Add Vehicle Details Button
+1.3.1.3.1 Taking vehicle type
+1.3.1.3.2 Taking license plate number
+1.3.1.3.3 Submitting vehicle details form
+1.3.1.4 Place Fuel Order Button
+1.3.1.4.1 Selecting fuel type
+1.3.1.4.2 Taking fuel quantity in liters
+1.3.1.4.3 Live calculate total price
+1.3.1.4.4 Apply Promo Code Option
+1.3.1.4.4.1 Taking promo code
+1.3.1.4.4.2 Verify and apply discount
+1.3.1.4.5 Choose Payment Method
+1.3.1.4.5.1 Select Cash on Delivery, Mobile Banking, or Card
+1.3.1.4.6 Confirm and place order
+1.3.1.5 Request Emergency Fuel Button
+1.3.1.5.1 Fetch live GPS location
+1.3.1.5.2 Instant request submission
+10
+1.3.1.6 Order History Button
+1.3.1.6.1 Show past orders table
+1.3.1.6.2 Download digital receipt option
+1.3.1.7 Logout Button
+1.3.1.7.1 Show login page [ref 1.2]
+1.3.2 Header
+1.3.2.1 App logo on top left
+1.3.2.2 Logged-in user name on top right
+1.3.2.3 Logout button on top right
